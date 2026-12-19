@@ -6,6 +6,18 @@
   const root = document.documentElement;
   root.classList.add("js");
 
+  // Al recargar, la página siempre arranca desde arriba (sin recordar el scroll ni saltar a un #ancla)
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  const toTop = () => {
+    window.scrollTo(0, 0);
+    if (window.__lenis) window.__lenis.scrollTo(0, { immediate: true, force: true });
+  };
+  toTop();
+  window.addEventListener("beforeunload", () => window.scrollTo(0, 0));
+  window.addEventListener("load", () => requestAnimationFrame(toTop));
+  window.addEventListener("pageshow", (e) => e.persisted && toTop());
+
   const OBRAS = window.OBRAS || [];
   const hasGSAP = typeof window.gsap !== "undefined" && typeof window.ScrollTrigger !== "undefined";
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -342,7 +354,7 @@
      Animaciones
      ------------------------------------------------------------------ */
   function setupMotion() {
-      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    if (ScrollTrigger.clearScrollMemory) ScrollTrigger.clearScrollMemory("manual");
     window.scrollTo(0, 0);
 
     gsap.set(root, { "--bg": THEMES.paper.bg, "--fg": THEMES.paper.fg });
