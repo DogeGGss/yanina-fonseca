@@ -22,7 +22,7 @@ index.html        estructura y textos de la página
 css/styles.css    estilos (paleta y fuentes arriba de todo, en :root)
 js/obras.js       catálogo de obras  ← acá se cargan/cambian los cuadros
 js/main.js        render de las secciones y animaciones
-assets/img/       fotos: ig-* y nudo-* son obras de Yanina; el resto son de muestra (ver CREDITOS.md)
+assets/img/       fotos: ig-* y nudo-* son obras de Yanina (origen de cada foto en CREDITOS.md)
 ```
 
 ## Recorrido de la página
@@ -49,6 +49,5 @@ El color de fondo de toda la página cambia según la sección.
 - [x] Email y WhatsApp.
 - [ ] Fotos reales de las obras en `assets/img/` y sus datos en `js/obras.js`.
 - [ ] Revisar el texto "Quién soy" y los servicios con Yanina.
-- [ ] Reemplazar las 5 obras que quedan con `muestra: true` en `js/obras.js` (ídolos y murales grandes: no encontré esos en su Instagram).
 - [ ] Pedirle a Yanina las fotos originales en alta (las de Instagram son de 640 px) y los nombres reales de cada obra.
-- [ ] Borrar `CREDITOS.md` y las fotos de muestra cuando ya no se usen.
+- [ ] Sumar obras de ídolos (Diego, Lio, Mafalda) y más murales cuando haya fotos: si falta material, se repiten sus obras con `repite: true` en `js/obras.js`.

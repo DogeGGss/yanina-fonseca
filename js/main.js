@@ -26,8 +26,6 @@
   const byCat = (c) => OBRAS.filter((o) => o.categoria === c);
   const dims = (o) => (o.w && o.h ? `width="${o.w}" height="${o.h}"` : "");
   const meta = (o) => [o.lugar, o.tecnica, o.medidas, o.anio].filter((x) => x && x !== "—").join(" · ");
-  // etiqueta para fotos provisorias (muestra: true en js/obras.js)
-  const badge = (o) => (o.muestra ? `<span class="sample" title="Foto de muestra: reemplazar por una obra real">Muestra</span>` : "");
 
   /* ------------------------------------------------------------------
      Render desde js/obras.js
@@ -40,7 +38,7 @@
         "beforeend",
         `<figure class="rcard" data-id="${o.id}" data-cursor="Ver" style="--ar:${o.w && o.h ? `${o.w}/${o.h}` : "3/4"};--arn:${o.w && o.h ? (o.w / o.h).toFixed(3) : 0.75}">
           <span class="rcard__n">${pad(i + 1)}</span>
-          <div class="rcard__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <div class="rcard__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" /></div>
           <figcaption><b>${esc(o.titulo)}</b><span>${esc(o.tecnica)} · ${o.anio}</span></figcaption>
         </figure>`
       );
@@ -53,7 +51,7 @@
       stack.insertAdjacentHTML(
         "beforeend",
         `<article class="acard" data-id="${o.id}" data-cursor="Ver">
-          <div class="acard__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <div class="acard__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" /></div>
           <div class="acard__body">
             <span class="acard__idx">${pad(i + 1)} / ${pad(arg.length)}</span>
             <div>
@@ -72,7 +70,7 @@
       list.insertAdjacentHTML(
         "beforeend",
         `<figure class="mural" data-id="${o.id}" data-cursor="Ver">
-          <div class="mural__media"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <div class="mural__media"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" /></div>
           <figcaption>
             <span class="mural__n">${pad(i + 1)}</span>
             <span class="mural__title">${esc(o.titulo)}</span>
@@ -88,7 +86,7 @@
       wall.insertAdjacentHTML(
         "beforeend",
         `<figure class="apiece apiece--${i % 4}" data-id="${o.id}" data-cursor="Ver" data-speed="${[0.6, 1.2, 0.9, 1.4][i % 4]}">
-          <div class="apiece__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <div class="apiece__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" /></div>
           <figcaption><b>${esc(o.titulo)}</b><span>${esc(o.tecnica || "")} · ${o.anio}</span></figcaption>
         </figure>`
       );
@@ -96,18 +94,19 @@
 
     // Grilla completa
     const grid = $(".grid");
-    OBRAS.forEach((o) => {
+    const unicas = OBRAS.filter((o) => !o.repite);
+    unicas.forEach((o) => {
       grid.insertAdjacentHTML(
         "beforeend",
         `<figure class="tile" data-id="${o.id}" data-cat="${o.categoria}" data-cursor="Ver">
-          <div class="tile__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <div class="tile__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" /></div>
           <figcaption><b>${esc(o.titulo)}</b><span>${o.anio}</span></figcaption>
         </figure>`
       );
     });
     $$(".filter").forEach((b) => {
       const f = b.dataset.filter;
-      $("sup", b).textContent = f === "all" ? OBRAS.length : byCat(f).length;
+      $("sup", b).textContent = f === "all" ? unicas.length : unicas.filter((o) => o.categoria === f).length;
     });
 
     $("#year").textContent = new Date().getFullYear();

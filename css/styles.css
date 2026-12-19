@@ -608,15 +608,6 @@ html.motion .acard {
 .hero__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; margin-top: 2rem; }
 .hero__ctas .btn { text-decoration: none; }
 
-/* Etiqueta de foto de muestra */
-.rcard__img, .acard__img, .mural__media, .tile__img { position: relative; }
-.sample {
-  position: absolute; top: .7rem; right: .7rem; z-index: 3;
-  font: 700 .65rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase;
-  padding: .45em .8em; border-radius: 99px;
-  background: rgba(23, 19, 15, .75); color: #fff; backdrop-filter: blur(4px);
-  pointer-events: none;
-}
 
 /* ==========================================================================
    Servicios
