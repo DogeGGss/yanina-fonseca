@@ -46,7 +46,7 @@ El color de fondo de toda la página cambia según la sección.
 
 - [x] Nombre de la artista: Yanina Fonseca (Trevelin, Chubut).
 - [x] Instagram: @yanina.fonseca.71.
-- [ ] Email y WhatsApp (en `index.html`: links de contacto y `data-email` / `data-whatsapp` del formulario).
+- [x] Email y WhatsApp.
 - [ ] Fotos reales de las obras en `assets/img/` y sus datos en `js/obras.js`.
 - [ ] Revisar el texto "Quién soy" y los servicios con Yanina.
 - [ ] Reemplazar las 5 obras que quedan con `muestra: true` en `js/obras.js` (ídolos y murales grandes: no encontré esos en su Instagram).
