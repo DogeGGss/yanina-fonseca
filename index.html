@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yanina Fonseca — Retratos y murales</title>
+  <meta name="description" content="Yanina Fonseca, artista plástica de Trevelin, Chubut. Retratos al óleo, murales y obra inspirada en la cultura argentina. Encargos y contacto." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='22' fill='%23f6b40e'/><g stroke='%23f6b40e' stroke-width='6'><path d='M50 4v18M50 78v18M4 50h18M78 50h18M17 17l13 13M70 70l13 13M17 83l13-13M70 30l13-13'/></g></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__sun"><svg viewBox="0 0 100 100"><use href="#sun" /></svg></div>
+    <div class="loader__count"><span>0</span>%</div>
+    <div class="loader__name">Yanina Fonseca</div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">Ver</span></div>
+
+  <!-- Barra de progreso -->
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- Navegación -->
+  <header class="nav">
+    <a href="#inicio" class="nav__logo" aria-label="Inicio">Y<em>F</em></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#rostros">Rostros</a>
+      <a href="#argentina">Argentina</a>
+      <a href="#murales">Murales</a>
+      <a href="#obras">Obras</a>
+    </nav>
+    <a href="#contacto" class="nav__cta">Encargá tu obra</a>
+  </header>
+
+  <main>
+    <!-- ───────── HERO ───────── -->
+    <section class="hero" id="inicio" data-theme="paper">
+      <div class="hero__cards">
+        <figure class="float" data-depth="0.9" style="--x:4%;--y:16%;--w:clamp(110px,13vw,210px);--r:-6deg"><img src="assets/img/nudo-carlotto.jpg" alt="" /></figure>
+        <figure class="float" data-depth="0.5" style="--x:9%;--y:60%;--w:clamp(120px,15vw,240px);--r:4deg"><img src="assets/img/mural-maradona-boca.jpg" alt="" /></figure>
+        <figure class="float" data-depth="1.2" style="--x:76%;--y:11%;--w:clamp(110px,12vw,200px);--r:7deg"><img src="assets/img/mafalda-estatua.jpg" alt="" /></figure>
+        <figure class="float" data-depth="0.7" style="--x:84%;--y:48%;--w:clamp(120px,14vw,230px);--r:-5deg"><img src="assets/img/nudo-cortinas.jpg" alt="" /></figure>
+        <figure class="float" data-depth="1.5" style="--x:66%;--y:79%;--w:clamp(90px,10vw,170px);--r:-3deg"><img src="assets/img/mural-messi-bcn.jpg" alt="" /></figure>
+        <figure class="float" data-depth="0.4" style="--x:22%;--y:9%;--w:clamp(80px,9vw,150px);--r:3deg"><img src="assets/img/caminito.jpg" alt="" /></figure>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__kicker"><span class="dot"></span> Artista plástica · Trevelin, Chubut</p>
+        <h1 class="hero__title">
+          <span class="line"><span class="split">Yanina</span></span>
+          <span class="line line--italic"><span class="split">Fonseca</span></span>
+        </h1>
+        <p class="hero__sub">Retratos que miran de frente.<br />Murales con alma argentina.</p>
+        <div class="hero__ctas">
+          <a href="#contacto" class="btn btn--sun">Pedí tu obra</a>
+          <a href="#servicios" class="btn btn--ghost">¿Qué te puedo pintar?</a>
+        </div>
+      </div>
+
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="badge__text">
+          <defs><path id="circle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+          <text><textPath href="#circle">Retratos ✶ Murales ✶ Cuadros ✶ Encargos ✶ </textPath></text>
+        </svg>
+        <svg viewBox="0 0 100 100" class="badge__sun"><use href="#sun" /></svg>
+      </div>
+
+      <a href="#manifiesto" class="scroll-hint"><span>Scrolleá</span><i></i></a>
+    </section>
+
+    <!-- ───────── MANIFIESTO ───────── -->
+    <section class="manifesto" id="manifiesto" data-theme="paper">
+      <p class="manifesto__label">— Quién soy</p>
+      <p class="manifesto__text" data-words>
+        Soy Yanina, artista plástica y profe en Trevelin, el Pueblo del Molino. Pinto rostros que te miran de frente,
+        ídolos que se sienten de la familia y paredes enteras que cuentan una historia.
+        Si tenés una cara que merece un cuadro o un muro que pide color, lo pintamos juntos.
+      </p>
+    </section>
+
+    <!-- ───────── SERVICIOS ───────── -->
+    <section class="servicios" id="servicios" data-theme="paper">
+      <div class="servicios__head">
+        <span class="section-num">Lo que hago</span>
+        <h2 class="section-title">¿Qué te puedo<br /><em>pintar?</em></h2>
+      </div>
+      <div class="services">
+        <article class="service">
+          <div class="service__img"><img src="assets/img/nudo-cortinas.jpg" alt="Detalle de rostro pintado por Yanina Fonseca" loading="lazy" /></div>
+          <div class="service__body">
+            <span class="service__n">01</span>
+            <h3>Retratos por encargo</h3>
+            <p>Mandame una foto y la convierto en un cuadro que se queda para siempre: tu familia, tu abuela, tu mascota, alguien que ya no está.</p>
+            <ul class="service__tags"><li>Desde una foto</li><li>Ideal para regalar</li><li>Envío o entrega en mano</li></ul>
+            <a href="#contacto" class="service__cta" data-tipo="Retrato">Pedir presupuesto <i>→</i></a>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service__img"><img src="assets/img/nudo-garganta.jpg" alt="Mural «Nudo en la Garganta» de Yanina Fonseca" loading="lazy" /></div>
+          <div class="service__body">
+            <span class="service__n">02</span>
+            <h3>Murales para escuelas e instituciones</h3>
+            <p>Soy profe: sé convertir una pared en un proyecto. Memoria, identidad, efemérides o el escudo del club, con propuesta pedagógica y la posibilidad de sumar a los chicos.</p>
+            <ul class="service__tags"><li>Escuelas</li><li>Municipios</li><li>Clubes</li><li>Bibliotecas</li></ul>
+            <a href="#contacto" class="service__cta" data-tipo="Mural para escuela o institución">Proponer un mural <i>→</i></a>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service__img"><img src="assets/img/mural-maradona-munro.jpg" alt="" loading="lazy" /></div>
+          <div class="service__body">
+            <span class="service__n">03</span>
+            <h3>Murales para casas y comercios</h3>
+            <p>Le doy identidad a tu pared: el frente del local, el quincho, la pieza de los chicos, la cervecería o el gimnasio. Una pared pintada se recuerda y se fotografía.</p>
+            <ul class="service__tags"><li>Interior y exterior</li><li>Boceto previo</li><li>Cualquier tamaño</li></ul>
+            <a href="#contacto" class="service__cta" data-tipo="Mural">Quiero un mural <i>→</i></a>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service__img"><img src="assets/img/mural-messi-bcn.jpg" alt="" loading="lazy" /></div>
+          <div class="service__body">
+            <span class="service__n">04</span>
+            <h3>Ídolos y cultura argentina</h3>
+            <p>Diego, Lio, la Scaloneta, Mafalda, el tango: cuadros con lo que nos hace argentinos, para tu casa, tu club o para regalarle a ese fanático.</p>
+            <ul class="service__tags"><li>Fútbol</li><li>Historieta</li><li>Música</li><li>Personajes</li></ul>
+            <a href="#contacto" class="service__cta" data-tipo="Cuadro argentino">Encargar un cuadro <i>→</i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────── ROSTROS (scroll horizontal) ───────── -->
+    <section class="rostros" id="rostros" data-theme="ink">
+      <div class="hscroll">
+        <div class="hscroll__track">
+          <div class="hscroll__intro">
+            <span class="section-num">01</span>
+            <h2 class="section-title">Rostros</h2>
+            <p class="section-lead">Cada cara es un paisaje. Retratos por encargo, de una foto o del natural, con la mirada como protagonista.</p>
+            <span class="hscroll__hint">Seguí bajando <i>→</i></span>
+          </div>
+          <!-- tarjetas generadas desde js/obras.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────── TRANSICIÓN ZOOM ───────── -->
+    <section class="zoom" data-theme="ink">
+      <div class="zoom__inner">
+        <h2 class="zoom__word zoom__word--l">Del rostro</h2>
+        <div class="zoom__frame"><img src="assets/img/nudo-garganta.jpg" alt="Mural «Nudo en la Garganta» de Yanina Fonseca, Escuela N° 705 de Trevelin" /></div>
+        <h2 class="zoom__word zoom__word--r">al muro</h2>
+      </div>
+    </section>
+
+    <!-- ───────── ARGENTINA (cartas apiladas) ───────── -->
+    <section class="argentina" id="argentina" data-theme="sky">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__row"><span>Diego ✶ Lio ✶ Mafalda ✶ La Boca ✶ Tango ✶ Fileteado ✶ Potrero ✶ Quino ✶&nbsp;</span><span>Diego ✶ Lio ✶ Mafalda ✶ La Boca ✶ Tango ✶ Fileteado ✶ Potrero ✶ Quino ✶&nbsp;</span></div>
+      </div>
+      <div class="argentina__head">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Argentina</h2>
+        <p class="section-lead">Memoria, ídolos, barrio y tinta. Lo que nos hace argentinos, pintado para quedarse.</p>
+      </div>
+      <div class="stack">
+        <!-- cartas generadas desde js/obras.js -->
+      </div>
+    </section>
+
+    <!-- ───────── MURALES ───────── -->
+    <section class="murales" id="murales" data-theme="night">
+      <div class="murales__head">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Pintar<br /><em>en grande</em></h2>
+        <p class="section-lead">Murales para escuelas, casas, comercios, clubes y espacios públicos. Del boceto al andamio.</p>
+      </div>
+      <div class="murales__list">
+        <!-- murales generados desde js/obras.js -->
+      </div>
+    </section>
+
+    <!-- ───────── TRAYECTORIA (prueba social) ───────── -->
+    <section class="trayectoria" id="trayectoria" data-theme="night">
+      <div class="trayectoria__quote">
+        <span class="section-num">Ya confiaron en mi trabajo</span>
+        <blockquote>
+          <p>“Sensibilidad, compromiso y talento.”</p>
+          <cite>Municipalidad de Trevelin, sobre el mural «Nudo en la Garganta»</cite>
+        </blockquote>
+      </div>
+      <ol class="timeline">
+        <li class="milestone">
+          <span class="milestone__year">2026</span>
+          <div>
+            <h3>Mural «Nudo en la Garganta»</h3>
+            <p>Escuela N° 705 “Néstor González Salvatierra”, Trevelin. Pintado para el Día de la Memoria, presentado junto a la Municipalidad y hoy parte del patrimonio cultural de la escuela.</p>
+          </div>
+        </li>
+        <li class="milestone">
+          <span class="milestone__year">2022</span>
+          <div>
+            <h3>Muestra «Madryn Itinerante»</h3>
+            <p>Obra seleccionada y expuesta en Puerto Madryn junto a artistas de Trevelin, con el acompañamiento de la Secretaría de Cultura.</p>
+          </div>
+        </li>
+        <li class="milestone">
+          <span class="milestone__year">2016</span>
+          <div>
+            <h3>Mural en la cancha municipal de pádel</h3>
+            <p>Trevelin. Parte de la recuperación del espacio deportivo, donde la prensa local la presentó como “artista de excelencia del Pueblo del Molino”.</p>
+          </div>
+        </li>
+        <li class="milestone milestone--next">
+          <span class="milestone__year">Hoy</span>
+          <div>
+            <h3>Tu pared, tu retrato</h3>
+            <p>El próximo trabajo puede ser el tuyo. <a href="#contacto">Escribime y lo charlamos →</a></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ───────── TODAS LAS OBRAS ───────── -->
+    <section class="obras" id="obras" data-theme="paper">
+      <div class="obras__head">
+        <h2 class="section-title">Todas las obras</h2>
+        <div class="filters" role="tablist" aria-label="Filtrar obras">
+          <button class="filter is-active" data-filter="all" role="tab" aria-selected="true">Todas <sup></sup></button>
+          <button class="filter" data-filter="retratos" role="tab" aria-selected="false">Retratos <sup></sup></button>
+          <button class="filter" data-filter="argentina" role="tab" aria-selected="false">Argentina <sup></sup></button>
+          <button class="filter" data-filter="murales" role="tab" aria-selected="false">Murales <sup></sup></button>
+        </div>
+      </div>
+      <div class="grid"><!-- generado desde js/obras.js --></div>
+    </section>
+
+    <!-- ───────── ENCARGOS ───────── -->
+    <section class="encargos" data-theme="paper">
+      <div class="encargos__sticky">
+        <span class="section-num">04</span>
+        <h2 class="section-title">¿Cómo<br /><em>encargar</em><br />una obra?</h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n">1</span>
+          <h3>Me escribís</h3>
+          <p>Contame qué tenés en mente: un retrato de alguien querido, tu ídolo, un mural para tu casa o tu local.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">2</span>
+          <h3>Boceto y presupuesto</h3>
+          <p>Te mando una propuesta con boceto, medidas, técnica, tiempos y precio. Ajustamos juntos hasta que te encante.</p>
+        </li>
+        <li class="step">
+          <span class="step__n">3</span>
+          <h3>Manos a la obra</h3>
+          <p>Pinto y te voy mostrando el proceso. Al final, entrega en mano en Trevelin y la zona, envío o pintura en el lugar.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ───────── CONTACTO ───────── -->
+    <section class="contacto" id="contacto" data-theme="ink">
+      <h2 class="contacto__big"><span>Hablemos</span></h2>
+      <div class="contacto__grid">
+        <div class="contacto__info">
+          <p class="section-lead">¿Una pared vacía, un aula que necesita una historia o una cara que merece un cuadro? Escribime y te paso boceto y presupuesto.</p>
+          <ul class="contacto__links">
+            <li><a href="mailto:hola@nombreartista.com" data-cursor="Escribir"><span>Email</span><b>hola@nombreartista.com</b></a></li>
+            <li><a href="https://wa.me/5491100000000" target="_blank" rel="noopener" data-cursor="Chatear"><span>WhatsApp</span><b>+54 9 11 0000-0000</b></a></li>
+            <li><a href="https://instagram.com/" target="_blank" rel="noopener" data-cursor="Seguir"><span>Instagram</span><b>@nombreartista</b></a></li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form" novalidate data-email="hola@nombreartista.com" data-whatsapp="5491100000000">
+          <div class="form__row">
+            <label class="field"><span>Nombre</span><input type="text" name="nombre" required autocomplete="name" /></label>
+            <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" /></label>
+          </div>
+          <fieldset class="chips">
+            <legend>¿Qué te interesa?</legend>
+            <label><input type="radio" name="tipo" value="Retrato" checked /><span>Retrato</span></label>
+            <label><input type="radio" name="tipo" value="Mural" /><span>Mural</span></label>
+            <label><input type="radio" name="tipo" value="Mural para escuela o institución" /><span>Escuela / institución</span></label>
+            <label><input type="radio" name="tipo" value="Cuadro argentino" /><span>Cuadro argentino</span></label>
+            <label><input type="radio" name="tipo" value="Otra cosa" /><span>Otra cosa</span></label>
+          </fieldset>
+          <label class="field"><span>Contame tu idea</span><textarea name="mensaje" rows="4" required></textarea></label>
+          <div class="form__actions">
+            <button type="submit" class="btn btn--sun" data-via="email">Enviar por email</button>
+            <button type="submit" class="btn btn--ghost" data-via="whatsapp">Enviar por WhatsApp</button>
+          </div>
+          <p class="form__msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <footer class="footer">
+        <span>© <span id="year"></span> Yanina Fonseca</span>
+        <span class="footer__sun"><svg viewBox="0 0 100 100"><use href="#sun" /></svg></span>
+        <span>Desde el Pueblo del Molino · Trevelin, Chubut</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" role="dialog" aria-modal="true" aria-label="Obra ampliada" hidden>
+    <button class="lightbox__close" aria-label="Cerrar">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" aria-label="Anterior">←</button>
+    <figure class="lightbox__fig">
+      <img alt="" />
+      <figcaption><b class="lb-title"></b><span class="lb-meta"></span></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" aria-label="Siguiente">→</button>
+  </div>
+
+  <!-- Sol de Mayo (símbolo reutilizable) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="sun" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <circle cx="50" cy="50" r="17" />
+        <g id="rays">
+          <path d="M48.6 4 L51.4 4 L52 30 L48 30 Z" />
+          <path d="M50 4 C46 12 54 18 50 26 C47 20 53 14 50 4Z" transform="rotate(11.25 50 50)" />
+        </g>
+        <use href="#rays" transform="rotate(22.5 50 50)" />
+        <use href="#rays" transform="rotate(45 50 50)" />
+        <use href="#rays" transform="rotate(67.5 50 50)" />
+        <use href="#rays" transform="rotate(90 50 50)" />
+        <use href="#rays" transform="rotate(112.5 50 50)" />
+        <use href="#rays" transform="rotate(135 50 50)" />
+        <use href="#rays" transform="rotate(157.5 50 50)" />
+        <use href="#rays" transform="rotate(180 50 50)" />
+        <use href="#rays" transform="rotate(202.5 50 50)" />
+        <use href="#rays" transform="rotate(225 50 50)" />
+        <use href="#rays" transform="rotate(247.5 50 50)" />
+        <use href="#rays" transform="rotate(270 50 50)" />
+        <use href="#rays" transform="rotate(292.5 50 50)" />
+        <use href="#rays" transform="rotate(315 50 50)" />
+        <use href="#rays" transform="rotate(337.5 50 50)" />
+      </g>
+    </symbol>
+  </svg>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/Flip.min.js"></script>
+  <script src="js/vendor/lenis.min.js"></script>
+  <script src="js/obras.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
