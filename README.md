@@ -22,7 +22,7 @@ index.html        estructura y textos de la página
 css/styles.css    estilos (paleta y fuentes arriba de todo, en :root)
 js/obras.js       catálogo de obras  ← acá se cargan/cambian los cuadros
 js/main.js        render de las secciones y animaciones
-assets/img/       fotos (las actuales son de muestra, ver CREDITOS.md)
+assets/img/       fotos: ig-* y nudo-* son obras de Yanina; el resto son de muestra (ver CREDITOS.md)
 ```
 
 ## Recorrido de la página
@@ -33,6 +33,7 @@ assets/img/       fotos (las actuales son de muestra, ver CREDITOS.md)
 3. **Rostros** — la sección se fija y los retratos pasan en horizontal.
 4. **Zoom** — una obra crece hasta ocupar la pantalla ("Del rostro al muro", con su mural real).
 5. **Argentina** — fondo celeste, marquesina que acelera con el scroll y cartas que se apilan.
+5b. **Obra de autor** — sus cuadros propios (fondo fuego), cada uno se mueve a distinta velocidad.
 6. **Murales** — cada mural se revela abriéndose desde el centro.
 6b. **Trayectoria** — cita de la Municipalidad y línea de tiempo con sus trabajos reales (2016, 2022, 2026).
 7. **Todas las obras** — grilla tipo masonry con filtros animados y visor (lightbox).
@@ -44,8 +45,10 @@ El color de fondo de toda la página cambia según la sección.
 ## Pendientes para personalizar
 
 - [x] Nombre de la artista: Yanina Fonseca (Trevelin, Chubut).
-- [ ] Email, WhatsApp e Instagram (en `index.html`: links de contacto y `data-email` / `data-whatsapp` del formulario).
+- [x] Instagram: @yanina.fonseca.71.
+- [ ] Email y WhatsApp (en `index.html`: links de contacto y `data-email` / `data-whatsapp` del formulario).
 - [ ] Fotos reales de las obras en `assets/img/` y sus datos en `js/obras.js`.
 - [ ] Revisar el texto "Quién soy" y los servicios con Yanina.
-- [ ] Reemplazar las obras marcadas con `muestra: true` en `js/obras.js` (en la página dicen "Muestra").
+- [ ] Reemplazar las 5 obras que quedan con `muestra: true` en `js/obras.js` (ídolos y murales grandes: no encontré esos en su Instagram).
+- [ ] Pedirle a Yanina las fotos originales en alta (las de Instagram son de 640 px) y los nombres reales de cada obra.
 - [ ] Borrar `CREDITOS.md` y las fotos de muestra cuando ya no se usen.

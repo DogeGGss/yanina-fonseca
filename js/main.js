@@ -18,6 +18,7 @@
     ink: { bg: "#17130f", fg: "#f3ece0" },
     sky: { bg: "#74acdf", fg: "#0f2236" },
     night: { bg: "#0e1a28", fg: "#f3ece0" },
+    fire: { bg: "#c9481c", fg: "#fbefe2" },
   };
 
   const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -77,6 +78,18 @@
             <span class="mural__title">${esc(o.titulo)}</span>
             <span class="mural__meta">${esc(o.lugar || "")}<br />${esc([o.tecnica, o.medidas, o.anio].filter((x) => x && x !== "—").join(" · "))}</span>
           </figcaption>
+        </figure>`
+      );
+    });
+
+    // Obra de autor: pared de cuadros
+    const wall = $(".autor__wall");
+    byCat("autor").forEach((o, i) => {
+      wall.insertAdjacentHTML(
+        "beforeend",
+        `<figure class="apiece apiece--${i % 4}" data-id="${o.id}" data-cursor="Ver" data-speed="${[0.6, 1.2, 0.9, 1.4][i % 4]}">
+          <div class="apiece__img"><img src="${o.img}" alt="${esc(o.titulo)}" ${dims(o)} loading="lazy" decoding="async" />${badge(o)}</div>
+          <figcaption><b>${esc(o.titulo)}</b><span>${esc(o.tecnica || "")} · ${o.anio}</span></figcaption>
         </figure>`
       );
     });
@@ -492,6 +505,13 @@
         stl.fromTo($("img", c), { scale: 1.3 }, { scale: 1, ease: "none", duration: 1 }, i - 1);
       });
     }
+
+    // ── Obra de autor: cuadros a distintas velocidades ──
+    $$(".apiece").forEach((p) => {
+      const sp = +p.dataset.speed;
+      gsap.fromTo(p, { y: 140 * sp }, { y: -140 * sp, ease: "none", scrollTrigger: { trigger: p, start: "top bottom", end: "bottom top", scrub: true } });
+      gsap.from($("img", p), { scale: 1.25, ease: "none", scrollTrigger: { trigger: p, start: "top bottom", end: "center center", scrub: true } });
+    });
 
     // ── Murales: revelado con clip-path ─────────────────
     $$(".mural").forEach((m) => {
