@@ -205,7 +205,11 @@ html:not(.js) .loader { display: none; }
   border: 6px solid #fff;
   will-change: transform;
 }
+.float { overflow: hidden; }
 .float img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+/* encuadres: el rostro de la chica y uno de los ojos */
+.float--fuego img { object-position: 11% 50%; scale: 1.35; transform-origin: 50% 24%; }
+.float--mirada img { object-position: 100% 50%; scale: 1.2; transform-origin: 52% 40%; }
 
 .hero__content { position: relative; z-index: 2; text-align: center; }
 .hero__kicker {
@@ -233,27 +237,6 @@ html:not(.js) .loader { display: none; }
   max-width: 30ch;
 }
 
-.badge {
-  position: absolute;
-  right: var(--pad); bottom: 2.5rem;
-  width: clamp(110px, 11vw, 150px); aspect-ratio: 1;
-  z-index: 3;
-}
-.badge__text { position: absolute; inset: 0; animation: spin 18s linear infinite; }
-.badge__text text { font-family: var(--sans); font-size: 15px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; fill: currentColor; }
-.badge__sun { position: absolute; inset: 30%; color: var(--sun); }
-
-.scroll-hint {
-  position: absolute; left: var(--pad); bottom: 2.5rem; z-index: 3;
-  display: flex; align-items: center; gap: .8rem;
-  font-size: .75rem; letter-spacing: .25em; text-transform: uppercase; text-decoration: none;
-}
-.scroll-hint i { width: 1px; height: 46px; background: currentColor; position: relative; overflow: hidden; }
-.scroll-hint i::after {
-  content: ""; position: absolute; left: 0; top: -50%; width: 100%; height: 50%; background: var(--bg);
-  animation: drip 1.8s var(--ease) infinite;
-}
-@keyframes drip { to { top: 110%; } }
 
 /* ==========================================================================
    Manifiesto
@@ -739,7 +722,6 @@ html:not(.motion) .timeline::before { transform: none; }
   .hero__sub { margin-top: 1.25rem; }
   .hero__ctas { margin-top: 1.5rem; }
   .hero__ctas .btn { flex: 1 1 100%; }
-  .badge, .scroll-hint { display: none; }
 
   /* Retratos: cuadros más grandes, centrados y con el texto debajo, siempre visible */
   .hscroll__track { gap: 1.25rem; padding-top: 4.5rem; }

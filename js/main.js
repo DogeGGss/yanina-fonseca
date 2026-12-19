@@ -382,13 +382,13 @@
     const floats = $$(".float");
     gsap.set(chars, { yPercent: 115 });
     gsap.set(floats, { scale: 0, opacity: 0 });
-    gsap.set([".hero__kicker", ".hero__sub", ".hero__ctas", ".badge", ".scroll-hint", ".nav"], { opacity: 0, y: 20 });
+    gsap.set([".hero__kicker", ".hero__sub", ".hero__ctas", ".nav"], { opacity: 0, y: 20 });
 
     const intro = () => {
       const tl = gsap.timeline({ delay: 0.35, onComplete: () => lenis && lenis.start() });
       tl.to(chars, { yPercent: 0, duration: 1.2, ease: "expo.out", stagger: 0.045 })
         .to(floats, { scale: 1, opacity: 1, duration: 1.1, ease: "back.out(1.4)", stagger: { each: 0.08, from: "random" } }, "-=0.9")
-        .to([".hero__kicker", ".hero__sub", ".hero__ctas", ".badge", ".scroll-hint", ".nav"], { opacity: 1, y: 0, duration: 0.8, stagger: 0.08, ease: "power3.out" }, "-=0.8");
+        .to([".hero__kicker", ".hero__sub", ".hero__ctas", ".nav"], { opacity: 1, y: 0, duration: 0.8, stagger: 0.08, ease: "power3.out" }, "-=0.8");
       if (!lenis) tl.eventCallback("onComplete", null);
     };
 
