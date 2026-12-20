@@ -38,7 +38,7 @@ assets/img/       fotos: ig-* y nudo-* son obras de Yanina (origen de cada foto 
 6b. **Trayectoria** — cita de la Municipalidad y línea de tiempo con sus trabajos reales (2016, 2022, 2026).
 7. **Todas las obras** — grilla tipo masonry con filtros animados y visor (lightbox).
 8. **Encargos** — los 3 pasos para pedir una obra.
-9. **Contacto** — formulario que arma el mensaje y lo abre por email o WhatsApp.
+9. **Contacto** — formulario que arma el mensaje y lo abre por email.
 
 El color de fondo de toda la página cambia según la sección.
 
@@ -46,7 +46,7 @@ El color de fondo de toda la página cambia según la sección.
 
 - [x] Nombre de la artista: Yanina Fonseca (Trevelin, Chubut).
 - [x] Instagram: @yanina.fonseca.71.
-- [x] Email y WhatsApp.
+- [x] Email (sin WhatsApp, a pedido).
 - [ ] Fotos reales de las obras en `assets/img/` y sus datos en `js/obras.js`.
 - [ ] Revisar el texto "Quién soy" y los servicios con Yanina.
 - [ ] Pedirle a Yanina las fotos originales en alta (las de Instagram son de 640 px) y los nombres reales de cada obra.

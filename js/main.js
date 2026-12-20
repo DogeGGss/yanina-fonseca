@@ -239,7 +239,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Formulario → email o WhatsApp
+     Formulario → email
      ------------------------------------------------------------------ */
   function setupForm() {
     const form = $("#contact-form");
@@ -251,8 +251,6 @@
         if (radio) radio.checked = true;
       })
     );
-    let via = "email";
-    $$("button[type=submit]", form).forEach((b) => b.addEventListener("click", () => (via = b.dataset.via)));
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       let ok = true;
@@ -267,12 +265,9 @@
       }
       const d = Object.fromEntries(new FormData(form));
       const text = `Hola! Soy ${d.nombre} (${d.email}).\nMe interesa: ${d.tipo}.\n\n${d.mensaje}`;
-      const url =
-        via === "whatsapp"
-          ? `https://wa.me/${form.dataset.whatsapp}?text=${encodeURIComponent(text)}`
-          : `mailto:${form.dataset.email}?subject=${encodeURIComponent(`Consulta: ${d.tipo}`)}&body=${encodeURIComponent(text)}`;
-      window.open(url, via === "whatsapp" ? "_blank" : "_self");
-      msg.textContent = via === "whatsapp" ? "Abriendo WhatsApp…" : "Abriendo tu correo…";
+      const url = `mailto:${form.dataset.email}?subject=${encodeURIComponent(`Consulta: ${d.tipo}`)}&body=${encodeURIComponent(text)}`;
+      window.open(url, "_self");
+      msg.textContent = "Abriendo tu correo…";
     });
   }
 
